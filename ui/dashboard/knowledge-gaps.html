@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NASA Space Biology | Knowledge Gaps</title>
+  <meta content="NASA Space Biology | Knowledge Gaps" property="og:title">
+  <meta content="NASA Space Biology | Knowledge Gaps" property="twitter:title">
+  <meta name="description" content="NASA Space Biology | Knowledge Gaps">
+
+  <link href="../assets/media/images/icons/logo.jpg" rel="shortcut icon" type="image/x-icon">
+
+  <link href="../assets/css/styles.bundle.css" rel="stylesheet" type="text/css">
+  <link href="../assets/plugins/aos-master/src/aos.css" rel="stylesheet" type="text/css">
+  <link href="../assets/css/pages/knowledge-gaps.css" rel="stylesheet" type="text/css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body class="">
+
+
+  <nav class="sidebar js-sidebar" data-aos="fade-right">
+    <div class="container">
+      <div class="sidebar-logo js-sidebar-logo" data-aos="fade-down" data-aos-delay="100">
+        <img src="../assets/media/images/icons/logo.jpg" alt="" class="sidebar-logo__image">
+      </div>
+      <div class="sidebar-menu">
+        <img src="../assets/media/images/icons/menu.svg" alt=""
+          class="sidebar-menu__hamburger-menu js-sidebar-menu__hamburger-menu">
+        <a href="dashboard-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="100">
+          <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Dashboard</p>
+        </a>
+        <a href="search-page.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="200">
+          <img src="../assets/media/images/icons/search.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Search</p>
+        </a>
+        <a href="wallet-v2.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="300">
+          <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+        </a>
+        <a href="consensus-analysis.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="400">
+          <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Consensus Analysis</p>
+        </a>
+        <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+          <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Settings</p>
+        </a>
+      </div>
+    </div>
+    <div class="sidebar-menu--mobile">
+      <a href="dashboard-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="100">
+        <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Dashboard</p>
+      </a>
+      <a href="search-page.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="200">
+        <img src="../assets/media/images/icons/search.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+        <p class="sidebar-menu__list-name">Search</p>
+      </a>
+      <a href="knowledge-gaps.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="300">
+        <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+      </a>
+      <a href="market-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="400">
+        <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Consensus Analysis</p>
+      </a>
+      <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+        <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Settings</p>
+      </a>
+    </div>
+  </nav>
+  <div class="knowledge knowledge--v2">
+    <div class="container container--dashboard-v2">
+      <nav class="navbar navbar-expand-lg header-navbar header-navbar-dashboard--v2" data-aos="fade-down">
+        <div class="container container--dashboard-nav">
+          <div class="navbar-left">
+            <a class="navbar-brand" href="#">
+              <p class="navbar-brand__text">Knowledge Gaps Page</p>
+              <img src="../assets/media/images/icons/logo.jpg" alt="" class="navbar-brand__icon">
+            </a>
+          </div>
+          <div class="navbar-right">
+            <div class="navbar-notifications">
+              <img src="../assets/media/images/icons/notifications.svg" alt="notifications-icon"
+                class="navbar-notifications__image">
+              <div class="navbar-notifications__dropdown">
+                <p class="fb-regular fb-regular--bold notifications__title">Notifications</p>
+                <div class="notifications__box">
+                  <div class="notifications__item">
+                    <div class="notifications__item-message">
+                      <p class="notifications__item-sender">Welcome!</p>
+                      <p class="notifications__item-text">Space Biology Research Article</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="navbar-profile-menu">
+              <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+              <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+                class="navbar-profile-menu__image">
+              <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+                class="navbar-profile-menu__arrow">
+              <div class="navbar-profile-menu__dropdown">
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+                </div>
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+                </div>
+              </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <img src="../assets/media/images/icons/menu.svg" alt="MENU">
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="navbar-collapse__content">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link" href="dashboard-v2.html">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="search-page.html">search</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="knowledge-gaps.html">Knowledge Gaps</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="consensus-analysis.html">Consensus Analysis</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="profile-v2.html">Profile</a>
+                </li>
+              </ul>
+              <div class="navbar-profile-menu">
+                <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+                <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+                  class="navbar-profile-menu__image">
+                <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+                  class="navbar-profile-menu__arrow">
+                <div class="navbar-profile-menu__dropdown">
+                  <div class="navbar-profile-menu__dropdown-item">
+                    <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+                  </div>
+                  <div class="navbar-profile-menu__dropdown-item">
+                    <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="navbar-search-popup">
+            <input type="text" class="navbar-search-popup__input js-navbar-search-popup__input" placeholder="Search">
+            <img src="../assets/media/images/icons/search.svg" alt="search-icon" class="navbar-search-popup__image">
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container container--dashboard">
+
+      <div class="row mb-4" data-aos="fade-up">
+        <div class="col-12">
+          <h1 class="knowledge-gaps-main-title">
+            <i class="fas fa-lightbulb"></i>
+            Knowledge Gaps Analysis
+          </h1>
+          <p class="knowledge-gaps-subtitle">Identify research gaps and future opportunities in space biology</p>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="100">
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="gap-stat-card">
+            <div class="gap-stat-card__icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <div class="gap-stat-card__content">
+              <h4 class="gap-stat-card__number">47</h4>
+              <p class="gap-stat-card__label">Critical Gaps Identified</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="gap-stat-card">
+            <div class="gap-stat-card__icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="gap-stat-card__content">
+              <h4 class="gap-stat-card__number">23</h4>
+              <p class="gap-stat-card__label">High Priority Areas</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="gap-stat-card">
+            <div class="gap-stat-card__icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <div class="gap-stat-card__content">
+              <h4 class="gap-stat-card__number">156</h4>
+              <p class="gap-stat-card__label">Research Opportunities</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="gap-stat-card">
+            <div class="gap-stat-card__icon">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <div class="gap-stat-card__content">
+              <h4 class="gap-stat-card__number">89%</h4>
+              <p class="gap-stat-card__label">Mission Readiness</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="200">
+        <div class="col-12">
+          <h3 class="section-title">
+            <i class="fas fa-exclamation-circle"></i>
+            Critical Knowledge Gaps
+          </h3>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="gap-card gap-card--high">
+            <div class="gap-card__header">
+              <div class="gap-card__priority">
+                <i class="fas fa-exclamation-triangle"></i>
+                High Priority
+              </div>
+              <div class="gap-card__category">Space Medicine</div>
+            </div>
+            <h4 class="gap-card__title">Long-term Cardiovascular Effects</h4>
+            <p class="gap-card__description">
+              Limited understanding of cardiovascular adaptation beyond 6 months in space.
+              Critical for Mars mission planning and crew health management.
+            </p>
+            <div class="gap-card__metrics">
+              <div class="gap-metric">
+                <span class="gap-metric__label">Research Need:</span>
+                <span class="gap-metric__value">Urgent</span>
+              </div>
+              <div class="gap-metric">
+                <span class="gap-metric__label">Impact:</span>
+                <span class="gap-metric__value">High</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="gap-card gap-card--medium">
+            <div class="gap-card__header">
+              <div class="gap-card__priority">
+                <i class="fas fa-exclamation-circle"></i>
+                Medium Priority
+              </div>
+              <div class="gap-card__category">Plant Biology</div>
+            </div>
+            <h4 class="gap-card__title">Crop Yield Optimization</h4>
+            <p class="gap-card__description">
+              Insufficient data on optimal growing conditions for food production in
+              closed-loop life support systems for long-duration missions.
+            </p>
+            <div class="gap-card__metrics">
+              <div class="gap-metric">
+                <span class="gap-metric__label">Research Need:</span>
+                <span class="gap-metric__value">Moderate</span>
+              </div>
+              <div class="gap-metric">
+                <span class="gap-metric__label">Impact:</span>
+                <span class="gap-metric__value">Medium</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="gap-card gap-card--high">
+            <div class="gap-card__header">
+              <div class="gap-card__priority">
+                <i class="fas fa-exclamation-triangle"></i>
+                High Priority
+              </div>
+              <div class="gap-card__category">Radiation Biology</div>
+            </div>
+            <h4 class="gap-card__title">Radiation Protection Strategies</h4>
+            <p class="gap-card__description">
+              Need for advanced radiation shielding and biological countermeasures
+              for deep space exploration beyond Earth's magnetosphere.
+            </p>
+            <div class="gap-card__metrics">
+              <div class="gap-metric">
+                <span class="gap-metric__label">Research Need:</span>
+                <span class="gap-metric__value">Critical</span>
+              </div>
+              <div class="gap-metric">
+                <span class="gap-metric__label">Impact:</span>
+                <span class="gap-metric__value">High</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="gap-card gap-card--low">
+            <div class="gap-card__header">
+              <div class="gap-card__priority">
+                <i class="fas fa-info-circle"></i>
+                Low Priority
+              </div>
+              <div class="gap-card__category">Microgravity Effects</div>
+            </div>
+            <h4 class="gap-card__title">Bone Density Recovery</h4>
+            <p class="gap-card__description">
+              Limited data on optimal exercise protocols and nutritional
+              interventions for bone density recovery post-mission.
+            </p>
+            <div class="gap-card__metrics">
+              <div class="gap-metric">
+                <span class="gap-metric__label">Research Need:</span>
+                <span class="gap-metric__value">Low</span>
+              </div>
+              <div class="gap-metric">
+                <span class="gap-metric__label">Impact:</span>
+                <span class="gap-metric__value">Low</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="300">
+        <div class="col-12">
+          <h3 class="section-title">
+            <i class="fas fa-lightbulb"></i>
+            Research Opportunities
+          </h3>
+        </div>
+        <div class="col-lg-8 mb-4">
+          <div class="opportunities-chart">
+            <div class="opportunities-chart__header">
+              <h5>Research Priority Matrix</h5>
+              <p>Impact vs. Urgency Analysis</p>
+            </div>
+            <div class="opportunities-chart__content">
+              <div class="priority-quadrant priority-quadrant--high-high">
+                <div class="priority-quadrant__label">High Impact, High Urgency</div>
+                <div class="priority-quadrant__count">12</div>
+                <div class="priority-quadrant__items">
+                  <span class="priority-item">Cardiovascular Health</span>
+                  <span class="priority-item">Radiation Protection</span>
+                  <span class="priority-item">Mental Health</span>
+                </div>
+              </div>
+              <div class="priority-quadrant priority-quadrant--high-low">
+                <div class="priority-quadrant__label">High Impact, Low Urgency</div>
+                <div class="priority-quadrant__count">8</div>
+                <div class="priority-quadrant__items">
+                  <span class="priority-item">Crop Optimization</span>
+                  <span class="priority-item">Waste Management</span>
+                </div>
+              </div>
+              <div class="priority-quadrant priority-quadrant--low-high">
+                <div class="priority-quadrant__label">Low Impact, High Urgency</div>
+                <div class="priority-quadrant__count">15</div>
+                <div class="priority-quadrant__items">
+                  <span class="priority-item">Exercise Protocols</span>
+                  <span class="priority-item">Sleep Studies</span>
+                </div>
+              </div>
+              <div class="priority-quadrant priority-quadrant--low-low">
+                <div class="priority-quadrant__label">Low Impact, Low Urgency</div>
+                <div class="priority-quadrant__count">12</div>
+                <div class="priority-quadrant__items">
+                  <span class="priority-item">Basic Research</span>
+                  <span class="priority-item">Long-term Studies</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <div class="recommendations-card">
+            <div class="recommendations-card__header">
+              <h5>
+                <i class="fas fa-bullseye"></i>
+                Strategic Recommendations
+              </h5>
+            </div>
+            <div class="recommendations-list">
+              <div class="recommendation-item">
+                <div class="recommendation-item__icon">
+                  <i class="fas fa-arrow-up"></i>
+                </div>
+                <div class="recommendation-item__content">
+                  <h6>Increase Funding</h6>
+                  <p>Focus on high-impact, high-urgency research areas</p>
+                </div>
+              </div>
+              <div class="recommendation-item">
+                <div class="recommendation-item__icon">
+                  <i class="fas fa-users"></i>
+                </div>
+                <div class="recommendation-item__content">
+                  <h6>Collaboration</h6>
+                  <p>Strengthen international partnerships</p>
+                </div>
+              </div>
+              <div class="recommendation-item">
+                <div class="recommendation-item__icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="recommendation-item__content">
+                  <h6>Timeline</h6>
+                  <p>Accelerate critical research by 2025</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="400">
+        <div class="col-12">
+          <h3 class="section-title">
+            <i class="fas fa-chart-pie"></i>
+            Knowledge Gap Distribution
+          </h3>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="gap-analysis-chart">
+            <div class="gap-analysis-chart__header">
+              <h5>Gaps by Research Domain</h5>
+            </div>
+            <div class="gap-analysis-chart__content">
+              <div class="gap-domain">
+                <div class="gap-domain__info">
+                  <span class="gap-domain__name">Space Medicine</span>
+                  <span class="gap-domain__percentage">35%</span>
+                </div>
+                <div class="gap-domain__bar">
+                  <div class="gap-domain__fill gap-fill--35 gap-fill--red"></div>
+                </div>
+              </div>
+              <div class="gap-domain">
+                <div class="gap-domain__info">
+                  <span class="gap-domain__name">Plant Biology</span>
+                  <span class="gap-domain__percentage">28%</span>
+                </div>
+                <div class="gap-domain__bar">
+                  <div class="gap-domain__fill gap-fill--28 gap-fill--green"></div>
+                </div>
+              </div>
+              <div class="gap-domain">
+                <div class="gap-domain__info">
+                  <span class="gap-domain__name">Radiation Biology</span>
+                  <span class="gap-domain__percentage">22%</span>
+                </div>
+                <div class="gap-domain__bar">
+                  <div class="gap-domain__fill gap-fill--22 gap-fill--orange"></div>
+                </div>
+              </div>
+              <div class="gap-domain">
+                <div class="gap-domain__info">
+                  <span class="gap-domain__name">Microgravity Effects</span>
+                  <span class="gap-domain__percentage">15%</span>
+                </div>
+                <div class="gap-domain__bar">
+                  <div class="gap-domain__fill gap-fill--15 gap-fill--blue"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="timeline-card">
+            <div class="timeline-card__header">
+              <h5>
+                <i class="fas fa-calendar-alt"></i>
+                Research Timeline
+              </h5>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-item">
+                <div class="timeline-item__date">2024</div>
+                <div class="timeline-item__content">
+                  <h6>Phase 1: Critical Gaps</h6>
+                  <p>Address high-priority cardiovascular and radiation research</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-item__date">2025</div>
+                <div class="timeline-item__content">
+                  <h6>Phase 2: Life Support</h6>
+                  <p>Focus on plant biology and closed-loop systems</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-item__date">2026</div>
+                <div class="timeline-item__content">
+                  <h6>Phase 3: Optimization</h6>
+                  <p>Refine protocols and prepare for Mars missions</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="../assets/js/scripts.bundle.js"></script>
+  <script src="../assets/js/custom/sidebar.js"></script>
+  <script src="../assets/plugins/aos-master/src/aos.js"></script>
+  <script src="../assets/js/custom/navbar.js"></script>
+
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      AOS.init({
+        duration: 800,
+        easing: 'ease-in-out',
+        once: true
+      });
+    });
+  </script>
+
+</body>
+
+</html>

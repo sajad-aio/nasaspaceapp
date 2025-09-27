@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NASA Space Biology | Consensus Analysis</title>
+  <meta content="NASA Space Biology | Consensus Analysis" property="og:title">
+  <meta content="NASA Space Biology | Consensus Analysis" property="twitter:title">
+  <meta name="description" content="NASA Space Biology | Consensus Analysis">
+
+  <link href="../assets/media/images/icons/logo.jpg" rel="shortcut icon" type="image/x-icon">
+
+  <link href="../assets/css/styles.bundle.css" rel="stylesheet" type="text/css">
+  <link href="../assets/plugins/aos-master/src/aos.css" rel="stylesheet" type="text/css">
+  <link href="../assets/css/pages/consensus-analysis.css" rel="stylesheet" type="text/css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body class="">
+
+  <nav class="sidebar js-sidebar" data-aos="fade-right">
+    <div class="container">
+      <div class="sidebar-logo js-sidebar-logo" data-aos="fade-down" data-aos-delay="100">
+        <img src="../assets/media/images/icons/logo.jpg" alt="" class="sidebar-logo__image">
+      </div>
+      <div class="sidebar-menu">
+        <img src="../assets/media/images/icons/menu.svg" alt=""
+          class="sidebar-menu__hamburger-menu js-sidebar-menu__hamburger-menu">
+        <a href="dashboard-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="100">
+          <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Dashboard</p>
+        </a>
+        <a href="search-page.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="200">
+          <img src="../assets/media/images/icons/search.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Search</p>
+        </a>
+        <a href="knowledge-gaps.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="300">
+          <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+        </a>
+        <a href="consensus-analysis.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="400">
+          <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Consensus Analysis</p>
+        </a>
+        <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+          <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Settings</p>
+        </a>
+      </div>
+    </div>
+    <div class="sidebar-menu--mobile">
+      <a href="dashboard-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="100">
+        <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Dashboard</p>
+      </a>
+      <a href="search-page.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="200">
+        <img src="../assets/media/images/icons/search.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+        <p class="sidebar-menu__list-name">Search</p>
+      </a>
+      <a href="knowledge-gaps.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="300">
+        <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+        <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+      </a>
+      <a href="consensus-analysis.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="400">
+        <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Consensus Analysis</p>
+      </a>
+      <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+        <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Settings</p>
+      </a>
+    </div>
+  </nav>
+  <div class="analysis analysis--v2">
+    <div class="container container--analysis-v2">
+      <nav class="navbar navbar-expand-lg header-navbar header-navbar-dashboard--v2" data-aos="fade-down">
+        <div class="container container--dashboard-nav">
+          <div class="navbar-left">
+            <a class="navbar-brand" href="#">
+              <p class="navbar-brand__text" style="margin-left: 4.5rem;">Consensus Analysis Page</p>
+              <img src="../assets/media/images/icons/logo.jpg" alt="" class="navbar-brand__icon">
+            </a>
+          </div>
+          <div class="navbar-right">
+            <div class="navbar-notifications">
+              <img src="../assets/media/images/icons/notifications.svg" alt="notifications-icon"
+                class="navbar-notifications__image">
+              <div class="navbar-notifications__dropdown">
+                <p class="fb-regular fb-regular--bold notifications__title">Notifications</p>
+                <div class="notifications__box">
+                  <div class="notifications__item">
+                    <div class="notifications__item-message">
+                      <p class="notifications__item-sender">Welcome!</p>
+                      <p class="notifications__item-text">Space Biology Research Article</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="navbar-profile-menu">
+              <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+              <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+                class="navbar-profile-menu__image">
+              <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+                class="navbar-profile-menu__arrow">
+              <div class="navbar-profile-menu__dropdown">
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+                </div>
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+                </div>
+              </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <img src="../assets/media/images/icons/menu.svg" alt="MENU">
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="navbar-collapse__content">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link" href="dashboard-v2.html">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="search-page.html">Search</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="knowledge-gaps.html">Knowledge Gaps</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="consensus-analysis.html">Consensus Analysis</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="profile-v2.html">Profile</a>
+                </li>
+              </ul>
+              <div class="navbar-profile-menu">
+                <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+                <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+                  class="navbar-profile-menu__image">
+                <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+                  class="navbar-profile-menu__arrow">
+                <div class="navbar-profile-menu__dropdown">
+                  <div class="navbar-profile-menu__dropdown-item">
+                    <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+                  </div>
+                  <div class="navbar-profile-menu__dropdown-item">
+                    <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="navbar-search-popup">
+            <input type="text" class="navbar-search-popup__input js-navbar-search-popup__input" placeholder="Search">
+            <img src="../assets/media/images/icons/search.svg" alt="search-icon" class="navbar-search-popup__image">
+          </div>
+        </div>
+      </nav>
+      <div class="container container--dashboard">
+
+        <div class="row mb-4" data-aos="fade-up">
+          <div class="col-12">
+            <h1 class="consensus-main-title">
+              <i class="fas fa-handshake"></i>
+              Consensus Analysis
+            </h1>
+            <p class="consensus-subtitle">Understanding scientific agreement and disagreement in space biology research
+            </p>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-card">
+              <div class="stat-card__icon">
+                <i class="fas fa-check-circle"></i>
+              </div>
+              <div class="stat-card__content">
+                <h4 class="stat-card__num">89%</h4>
+                <p class="stat-card__text">Scientific Consensus</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-card">
+              <div class="stat-card__icon">
+                <i class="fas fa-exclamation-circle"></i>
+              </div>
+              <div class="stat-card__content">
+                <h4 class="stat-card__num">12</h4>
+                <p class="stat-card__text">Disputed Areas</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-card">
+              <div class="stat-card__icon">
+                <i class="fas fa-lightbulb"></i>
+              </div>
+              <div class="stat-card__content">
+                <h4 class="stat-card__num">156</h4>
+                <p class="stat-card__text">Consensus Points</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-card">
+              <div class="stat-card__icon">
+                <i class="fas fa-frown"></i>
+              </div>
+              <div class="stat-card__content">
+                <h4 class="stat-card__num">23</h4>
+                <p class="stat-card__text">Research Conflicts</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-lg-6 mb-4">
+            <div class="card chart-card">
+              <div class="card-header">
+                <h3 class="card-title">
+                  <i class="fas fa-chart-pie"></i>
+                  Consensus Distribution
+                </h3>
+              </div>
+              <div class="card-body">
+                <canvas id="consensusPieChart"></canvas>
+                <div class="chart-legend">
+                  <div class="legend-item">
+                    <span class="legend-color" style="background-color: #11CABE;"></span> High Consensus (60%)
+                  </div>
+                  <div class="legend-item">
+                    <span class="legend-color" style="background-color: #BD47FB;"></span> Medium Consensus (25%)
+                  </div>
+                  <div class="legend-item">
+                    <span class="legend-color" style="background-color: #F27F16;"></span> Low Consensus (15%)
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card chart-card">
+              <div class="card-header">
+                <h3 class="card-title">
+                  <i class="fas fa-chart-line"></i>
+                  Consensus Trend Over Time
+                </h3>
+              </div>
+              <div class="card-body">
+                <canvas id="consensusLineChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-12">
+            <h3 class="section-title">
+              <i class="fas fa-exclamation-triangle"></i>
+              Disputed Research Areas
+            </h3>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-flask"></i>
+                  Radiation Shielding Effectiveness
+                </h5>
+                <p class="card-text">Conflicting results on optimal materials and thickness for long-duration missions
+                  to Mars. Some studies suggest multi-layered composites, while others favor water-based solutions.</p>
+                <span class="badge badge-danger">High Disagreement</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-seedling"></i>
+                  Plant Growth in Lunar Regolith
+                </h5>
+                <p class="card-text">Varied success rates and growth patterns observed when cultivating plants directly
+                  in simulated lunar soil. Factors like nutrient supplementation and light spectrum show inconsistent
+                  impacts.</p>
+                <span class="badge badge-warning">Medium Disagreement</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-heartbeat"></i>
+                  Cardiovascular Deconditioning Countermeasures
+                </h5>
+                <p class="card-text">Debate on the most effective combination of exercise protocols and pharmacological
+                  interventions to mitigate cardiac atrophy and orthostatic intolerance during prolonged spaceflight.
+                </p>
+                <span class="badge badge-danger">High Disagreement</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-microscope"></i>
+                  Microbial Adaptation to Space Environment
+                </h5>
+                <p class="card-text">Discrepancies in observed genetic mutations and virulence changes in microbes
+                  exposed to microgravity and radiation, leading to different conclusions on crew health risks.</p>
+                <span class="badge badge-warning">Medium Disagreement</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="400">
+          <div class="col-12">
+            <h3 class="section-title">
+              <i class="fas fa-lightbulb"></i>
+              Recommendations for Resolution
+            </h3>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-flask-scientific"></i>
+                  Standardize Experimental Protocols
+                </h5>
+                <p class="card-text">Implement unified methodologies for radiation shielding tests and plant growth
+                  experiments to reduce variability and improve comparability of results across studies.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-users"></i>
+                  Facilitate Cross-Disciplinary Workshops
+                </h5>
+                <p class="card-text">Organize workshops bringing together experts in cardiovascular physiology, exercise
+                  science, and pharmacology to synthesize findings and develop consensus guidelines.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-database"></i>
+                  Integrate Multi-Omics Data
+                </h5>
+                <p class="card-text">Encourage studies that combine genomic, proteomic, and metabolomic data to provide
+                  a more holistic understanding of microbial responses to spaceflight.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-chart-line"></i>
+                  Longitudinal Studies on Countermeasures
+                </h5>
+                <p class="card-text">Conduct longer-duration studies with larger cohorts to assess the long-term
+                  efficacy of various countermeasures for cardiovascular deconditioning.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="500">
+          <div class="col-12">
+            <h3 class="section-title">
+              <i class="fas fa-chart-line"></i>
+              Research Progress Analysis
+            </h3>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-rocket"></i>
+                  Cardiovascular Research
+                </h5>
+                <div class="progress mb-3">
+                  <div class="progress-bar" style="width: 85%"></div>
+                </div>
+                <p class="card-text">85% Complete - Major breakthroughs in understanding microgravity effects on heart
+                  function</p>
+                <span class="badge badge-success">High Progress</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-seedling"></i>
+                  Plant Biology
+                </h5>
+                <div class="progress mb-3">
+                  <div class="progress-bar" style="width: 72%"></div>
+                </div>
+                <p class="card-text">72% Complete - Significant advances in space agriculture and food production</p>
+                <span class="badge badge-warning">Medium Progress</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-shield-alt"></i>
+                  Radiation Biology
+                </h5>
+                <div class="progress mb-3">
+                  <div class="progress-bar" style="width: 45%"></div>
+                </div>
+                <p class="card-text">45% Complete - Critical gaps in long-term radiation protection strategies</p>
+                <span class="badge badge-danger">Low Progress</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="600">
+          <div class="col-12">
+            <h3 class="section-title">
+              <i class="fas fa-exclamation-triangle"></i>
+              Critical Knowledge Gaps
+            </h3>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card gap-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-clock"></i>
+                  Long-term Space Exposure Effects
+                </h5>
+                <p class="card-text">Limited data on human health effects beyond 1 year in space. Critical for Mars
+                  mission planning.</p>
+                <div class="gap-priority">
+                  <span class="badge badge-danger">Critical Priority</span>
+                  <span class="gap-impact">High Mission Impact</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card gap-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-dna"></i>
+                  Genetic Adaptation Mechanisms
+                </h5>
+                <p class="card-text">Insufficient understanding of how organisms adapt genetically to space environment
+                  over generations.</p>
+                <div class="gap-priority">
+                  <span class="badge badge-warning">Medium Priority</span>
+                  <span class="gap-impact">Medium Mission Impact</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card gap-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-brain"></i>
+                  Cognitive Function in Space
+                </h5>
+                <p class="card-text">Limited research on cognitive performance and mental health during extended space
+                  missions.</p>
+                <div class="gap-priority">
+                  <span class="badge badge-warning">Medium Priority</span>
+                  <span class="gap-impact">Medium Mission Impact</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card gap-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-microscope"></i>
+                  Microbial Ecosystem Dynamics
+                </h5>
+                <p class="card-text">Incomplete understanding of how microbial communities change in closed space
+                  environments.</p>
+                <div class="gap-priority">
+                  <span class="badge badge-danger">Critical Priority</span>
+                  <span class="gap-impact">High Mission Impact</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="700">
+          <div class="col-12">
+            <h3 class="section-title">
+              <i class="fas fa-rocket"></i>
+              Mission Readiness Assessment
+            </h3>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card mission-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-moon"></i>
+                  Lunar Mission Readiness
+                </h5>
+                <div class="readiness-score">
+                  <div class="score-circle">
+                    <span class="score-number">78%</span>
+                  </div>
+                  <div class="score-details">
+                    <p class="score-text">Ready for 30-day missions</p>
+                    <div class="readiness-factors">
+                      <div class="factor">
+                        <span class="factor-name">Human Health:</span>
+                        <span class="factor-status ready">Ready</span>
+                      </div>
+                      <div class="factor">
+                        <span class="factor-name">Life Support:</span>
+                        <span class="factor-status ready">Ready</span>
+                      </div>
+                      <div class="factor">
+                        <span class="factor-name">Radiation:</span>
+                        <span class="factor-status warning">Needs Work</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card mission-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fas fa-globe"></i>
+                  Mars Mission Readiness
+                </h5>
+                <div class="readiness-score">
+                  <div class="score-circle">
+                    <span class="score-number">45%</span>
+                  </div>
+                  <div class="score-details">
+                    <p class="score-text">Not ready for long-duration missions</p>
+                    <div class="readiness-factors">
+                      <div class="factor">
+                        <span class="factor-name">Human Health:</span>
+                        <span class="factor-status warning">Needs Work</span>
+                      </div>
+                      <div class="factor">
+                        <span class="factor-name">Life Support:</span>
+                        <span class="factor-status warning">Needs Work</span>
+                      </div>
+                      <div class="factor">
+                        <span class="factor-name">Radiation:</span>
+                        <span class="factor-status danger">Critical</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="800">
+          <div class="col-12">
+            <h3 class="section-title">
+              <i class="fas fa-th"></i>
+              Research Priority Matrix
+            </h3>
+          </div>
+          <div class="col-12">
+            <div class="priority-matrix">
+              <div class="matrix-header">
+                <div class="matrix-cell header">Research Area</div>
+                <div class="matrix-cell header">Mission Impact</div>
+                <div class="matrix-cell header">Knowledge Gap</div>
+                <div class="matrix-cell header">Priority Level</div>
+                <div class="matrix-cell header">Timeline</div>
+              </div>
+              <div class="matrix-row high-priority">
+                <div class="matrix-cell">Long-term Radiation Effects</div>
+                <div class="matrix-cell">High</div>
+                <div class="matrix-cell">Critical</div>
+                <div class="matrix-cell">
+                  <span class="badge badge-danger">Critical</span>
+                </div>
+                <div class="matrix-cell">1-2 years</div>
+              </div>
+              <div class="matrix-row high-priority">
+                <div class="matrix-cell">Cardiovascular Countermeasures</div>
+                <div class="matrix-cell">High</div>
+                <div class="matrix-cell">Medium</div>
+                <div class="matrix-cell">
+                  <span class="badge badge-warning">High</span>
+                </div>
+                <div class="matrix-cell">2-3 years</div>
+              </div>
+              <div class="matrix-row medium-priority">
+                <div class="matrix-cell">Plant Growth Optimization</div>
+                <div class="matrix-cell">Medium</div>
+                <div class="matrix-cell">Medium</div>
+                <div class="matrix-cell">
+                  <span class="badge badge-info">Medium</span>
+                </div>
+                <div class="matrix-cell">3-4 years</div>
+              </div>
+              <div class="matrix-row medium-priority">
+                <div class="matrix-cell">Microbial Adaptation</div>
+                <div class="matrix-cell">Medium</div>
+                <div class="matrix-cell">High</div>
+                <div class="matrix-cell">
+                  <span class="badge badge-info">Medium</span>
+                </div>
+                <div class="matrix-cell">4-5 years</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <script src="../assets/js/scripts.bundle.js"></script>
+  <script src="../assets/js/custom/sidebar.js"></script>
+  <script src="../assets/plugins/aos-master/src/aos.js"></script>
+  <script src="../assets/js/custom/navbar.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      AOS.init({
+        duration: 800,
+        easing: 'ease-in-out',
+        once: true
+      });
+
+      const consensusPieCtx = document.getElementById('consensusPieChart').getContext('2d');
+      new Chart(consensusPieCtx, {
+        type: 'doughnut',
+        data: {
+          labels: ['High Consensus', 'Medium Consensus', 'Low Consensus'],
+          datasets: [{
+            data: [60, 25, 15],
+            backgroundColor: ['#11CABE', '#BD47FB', '#F27F16'],
+            hoverOffset: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false
+            },
+            tooltip: {
+              callbacks: {
+                label: function (context) {
+                  let label = context.label || '';
+                  if (label) {
+                    label += ': ';
+                  }
+                  if (context.parsed !== null) {
+                    label += context.parsed + '%';
+                  }
+                  return label;
+                }
+              }
+            }
+          }
+        }
+      });
+
+      const consensusLineCtx = document.getElementById('consensusLineChart').getContext('2d');
+      new Chart(consensusLineCtx, {
+        type: 'line',
+        data: {
+          labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024'],
+          datasets: [{
+            label: 'Scientific Consensus (%)',
+            data: [75, 78, 82, 85, 88, 89, 91],
+            borderColor: '#246CF9',
+            backgroundColor: 'rgba(36, 108, 249, 0.2)',
+            fill: true,
+            tension: 0.4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: true,
+              labels: {
+                color: '#A5ADCF'
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label: function (context) {
+                  let label = context.dataset.label || '';
+                  if (label) {
+                    label += ': ';
+                  }
+                  if (context.parsed.y !== null) {
+                    label += context.parsed.y + '%';
+                  }
+                  return label;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: {
+                color: '#34384C'
+              },
+              ticks: {
+                color: '#A5ADCF'
+              }
+            },
+            y: {
+              grid: {
+                color: '#34384C'
+              },
+              ticks: {
+                color: '#A5ADCF',
+                callback: function (value) {
+                  return value + '%';
+                }
+              }
+            }
+          }
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

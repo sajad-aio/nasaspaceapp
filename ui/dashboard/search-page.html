@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NASA Space Biology | Research Search</title>
+  <meta content="NASA Space Biology | Research Search" property="og:title">
+  <meta content="NASA Space Biology | Research Search" property="twitter:title">
+  <meta name="description"
+    content="Find and explore NASA Space Biology publications, keywords, content analysis, and similar articles.">
+
+  <link href="../assets/media/images/icons/logo.jpg" rel="shortcut icon" type="image/x-icon">
+
+  <link href="../assets/css/styles.bundle.css" rel="stylesheet" type="text/css">
+  <link href="../assets/plugins/aos-master/src/aos.css" rel="stylesheet" type="text/css">
+  <link href="../assets/css/pages/search-page.css" rel="stylesheet" type="text/css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="">
+
+  <nav class="sidebar js-sidebar" data-aos="fade-right">
+    <div class="container">
+      <div class="sidebar-logo js-sidebar-logo" data-aos="fade-down" data-aos-delay="100">
+        <img src="../assets/media/images/icons/logo.jpg" alt="" class="sidebar-logo__image">
+      </div>
+      <div class="sidebar-menu">
+        <img src="../assets/media/images/icons/menu.svg" alt=""
+          class="sidebar-menu__hamburger-menu js-sidebar-menu__hamburger-menu">
+        <a href="dashboard-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="100">
+          <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Dashboard</p>
+        </a>
+        <a href="search-page.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="200">
+          <img src="../assets/media/images/icons/search.png" alt="" class="sidebar-menu__list-icon"
+            style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Search</p>
+        </a>
+        <a href="knowledge-gaps.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="300">
+          <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon"
+            style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+        </a>
+        <a href="consensus-analysis.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="400">
+          <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Consensus Analysis</p>
+        </a>
+        <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+          <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Settings</p>
+        </a>
+      </div>
+    </div>
+    <div class="sidebar-menu--mobile">
+      <a href="dashboard-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="100">
+        <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Dashboard</p>
+      </a>
+      <a href="search-page.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="200">
+        <img src="../assets/media/images/icons/search.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Search</p>
+      </a>
+      <a href="knowledge-gaps.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="300">
+        <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon"
+          style="width: 24px;height: 24px;">
+        <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+      </a>
+      <a href="consensus-analysis.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="400">
+        <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Consensus Analysis</p>
+      </a>
+      <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+        <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Settings</p>
+      </a>
+    </div>
+  </nav>
+  <div class="search search--v2">
+    <div class="container container--search-v2">
+      <nav class="navbar navbar-expand-lg header-navbar header-navbar-dashboard--v2" data-aos="fade-down">
+        <div class="container container--dashboard-nav">
+          <div class="navbar-left">
+            <a class="navbar-brand" href="#">
+              <p class="navbar-brand__text">Search Page</p>
+              <img src="../assets/media/images/icons/logo.jpg" alt="" class="navbar-brand__icon">
+            </a>
+          </div>
+          <div class="navbar-right">
+            <div class="navbar-notifications">
+              <img src="../assets/media/images/icons/notifications.svg" alt="notifications-icon"
+                class="navbar-notifications__image">
+              <div class="navbar-notifications__dropdown">
+                <p class="fb-regular fb-regular--bold notifications__title">Notifications</p>
+                <div class="notifications__box">
+                  <div class="notifications__item">
+                    <div class="notifications__item-message">
+                      <p class="notifications__item-sender">Welcome!</p>
+                      <p class="notifications__item-text">Space Biology Research Article</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="navbar-profile-menu">
+              <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+              <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+                class="navbar-profile-menu__image">
+              <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+                class="navbar-profile-menu__arrow">
+              <div class="navbar-profile-menu__dropdown">
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+                </div>
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+                </div>
+              </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <img src="../assets/media/images/icons/menu.svg" alt="MENU">
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="navbar-collapse__content">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link" href="dashboard-v2.html">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="search-page.html">Search</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="knowledge-gaps.html">Knowledge Gaps</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="consensus-analysis.html">Consensus Analysis</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="profile-v2.html">Profile</a>
+                </li>
+              </ul>
+              <div class="navbar-profile-menu">
+                <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+                <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+                  class="navbar-profile-menu__image">
+                <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+                  class="navbar-profile-menu__arrow">
+                <div class="navbar-profile-menu__dropdown">
+                  <div class="navbar-profile-menu__dropdown-item">
+                    <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+                  </div>
+                  <div class="navbar-profile-menu__dropdown-item">
+                    <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="navbar-search-popup">
+            <input type="text" class="navbar-search-popup__input js-navbar-search-popup__input" placeholder="Search">
+            <img src="../assets/media/images/icons/search.svg" alt="search-icon" class="navbar-search-popup__image">
+          </div>
+        </div>
+      </nav>
+      <div class="container container--dashboard">
+        <div class="row mb-5" data-aos="fade-up">
+          <div class="col-12">
+            <h1 class="search-main-title">
+              <i class="fas fa-search"></i>
+              Research Search
+            </h1>
+            <p class="search-subtitle">Find and explore NASA Space Biology publications</p>
+          </div>
+        </div>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-12">
+            <div class="advanced-search-card">
+              <div class="search-header">
+                <h3>
+                  <i class="fas fa-filter"></i>
+                  Search & Filter Options
+                </h3>
+              </div>
+
+              <div class="filters-section">
+                <div class="filters-grid">
+
+                  <div class="filter-group">
+                    <h4>
+                      <i class="fas fa-dna"></i>
+                      Research Domain
+                    </h4>
+                    <input type="text" class="filter-input" placeholder="e.g., Space Medicine, Plant Biology">
+                  </div>
+
+                  <div class="filter-group">
+                    <h4>
+                      <i class="fas fa-user"></i>
+                      Author
+                    </h4>
+                    <input type="text" class="filter-input" placeholder="e.g., Dr. Sarah Johnson">
+                  </div>
+
+                  <div class="filter-group">
+                    <h4>
+                      <i class="fas fa-calendar"></i>
+                      Publication Year
+                    </h4>
+                    <input type="text" class="filter-input" placeholder="e.g., 2020-2023">
+                  </div>
+
+                  <div class="filter-group">
+                    <h4>
+                      <i class="fas fa-tags"></i>
+                      Keywords
+                    </h4>
+                    <input type="text" class="filter-input" placeholder="e.g., microgravity, radiation, DNA">
+                  </div>
+
+                  <div class="filter-group">
+                    <h4>
+                      <i class="fas fa-file-alt"></i>
+                      Content Type
+                    </h4>
+                    <div class="toggle-group">
+                      <div class="toggle-item">
+                        <label class="toggle-label">
+                          <input type="checkbox" class="toggle-checkbox" checked>
+                          <span class="toggle-slider"></span>
+                          <span class="toggle-text">Peer Reviewed Only</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="filter-group">
+                    <h4>
+                      <i class="fas fa-search"></i>
+                      Search Scope
+                    </h4>
+                    <div class="toggle-group">
+                      <div class="toggle-item">
+                        <label class="toggle-label">
+                          <input type="checkbox" class="toggle-checkbox" checked>
+                          <span class="toggle-slider"></span>
+                          <span class="toggle-text">Include Full Text</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+                <div class="search-button-section">
+                  <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                    Search Articles
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5 mt-3-5rem" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-12">
+            <div class="results-header">
+              <h3>
+                <i class="fas fa-list"></i>
+                Search Results
+              </h3>
+              <div class="results-info">
+                <span class="results-count">608 articles found</span>
+                <div class="sort-options">
+                  <select class="sort-select">
+                    <option value="relevance">Sort by Relevance</option>
+                    <option value="date">Sort by Date</option>
+                    <option value="title">Sort by Title</option>
+                    <option value="citations">Sort by Citations</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-12">
+            <div class="search-results">
+
+              <div class="result-item">
+                <div class="result-header">
+                  <h4 class="result-title">Effects of Microgravity on Cardiovascular Function in Astronauts</h4>
+                  <div class="result-meta">
+                    <span class="result-author">
+                      <i class="fas fa-user"></i>
+                      Dr. Sarah Johnson, NASA Ames Research Center
+                    </span>
+                    <span class="result-date">
+                      <i class="fas fa-calendar"></i>
+                      2023
+                    </span>
+                    <span class="result-domain">
+                      <i class="fas fa-tag"></i>
+                      Space Medicine
+                    </span>
+                  </div>
+                </div>
+                <div class="result-content">
+                  <p class="result-abstract">
+                    This study examines the cardiovascular adaptations in astronauts during long-duration space
+                    missions. Key findings include significant changes in heart rate variability and blood pressure
+                    regulation under microgravity conditions...
+                  </p>
+                  <div class="result-keywords">
+                    <span class="keyword-tag">microgravity</span>
+                    <span class="keyword-tag">cardiovascular</span>
+                    <span class="keyword-tag">astronauts</span>
+                    <span class="keyword-tag">space medicine</span>
+                  </div>
+                </div>
+
+                <!-- **میتونید از این اکشن ها استفاده کنید ** -->
+
+                <!-- <div class="result-actions">
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-eye"></i>
+                    View Details
+                  </button>
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-download"></i>
+                    Download PDF
+                  </button>
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-bookmark"></i>
+                    Save
+                  </button>
+                </div> -->
+              </div>
+
+              <div class="result-item">
+                <div class="result-header">
+                  <h4 class="result-title">Plant Growth Optimization in Space Environments</h4>
+                  <div class="result-meta">
+                    <span class="result-author">
+                      <i class="fas fa-user"></i>
+                      Dr. Michael Chen, Kennedy Space Center
+                    </span>
+                    <span class="result-date">
+                      <i class="fas fa-calendar"></i>
+                      2023
+                    </span>
+                    <span class="result-domain">
+                      <i class="fas fa-tag"></i>
+                      Plant Biology
+                    </span>
+                  </div>
+                </div>
+                <div class="result-content">
+                  <p class="result-abstract">
+                    Research on optimizing plant growth systems for future Mars missions. This study demonstrates
+                    improved yield and nutritional content in space-grown vegetables using advanced LED lighting
+                    and nutrient delivery systems...
+                  </p>
+                  <div class="result-keywords">
+                    <span class="keyword-tag">plant growth</span>
+                    <span class="keyword-tag">space agriculture</span>
+                    <span class="keyword-tag">LED lighting</span>
+                    <span class="keyword-tag">Mars mission</span>
+                  </div>
+                </div>
+
+                <!-- **میتونید از این اکشن ها استفاده کنید ** -->
+
+                <!-- <div class="result-actions">
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-eye"></i>
+                    View Details
+                  </button>
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-download"></i>
+                    Download PDF
+                  </button>
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-bookmark"></i>
+                    Save
+                  </button>
+                </div> -->
+              </div>
+
+              <div class="result-item">
+                <div class="result-header">
+                  <h4 class="result-title">Radiation Effects on Cellular DNA in Space</h4>
+                  <div class="result-meta">
+                    <span class="result-author">
+                      <i class="fas fa-user"></i>
+                      Dr. Elena Rodriguez, Johnson Space Center
+                    </span>
+                    <span class="result-date">
+                      <i class="fas fa-calendar"></i>
+                      2022
+                    </span>
+                    <span class="result-domain">
+                      <i class="fas fa-tag"></i>
+                      Radiation Biology
+                    </span>
+                  </div>
+                </div>
+                <div class="result-content">
+                  <p class="result-abstract">
+                    Comprehensive analysis of cosmic radiation effects on cellular DNA integrity. This research
+                    provides critical insights for developing protective measures for future deep space missions
+                    and long-term space habitation...
+                  </p>
+                  <div class="result-keywords">
+                    <span class="keyword-tag">radiation</span>
+                    <span class="keyword-tag">DNA damage</span>
+                    <span class="keyword-tag">cosmic rays</span>
+                    <span class="keyword-tag">space radiation</span>
+                  </div>
+                </div>
+
+                <!-- **میتونید از این اکشن ها استفاده کنید ** -->
+
+                <!-- <div class="result-actions">
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-eye"></i>
+                    View Details
+                  </button>
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-download"></i>
+                    Download PDF
+                  </button>
+                  <button class="btn-outline-sm">
+                    <i class="fas fa-bookmark"></i>
+                    Save
+                  </button>
+                </div> -->
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <br>
+
+        <div class="row mb-5" data-aos="fade-up" data-aos-delay="350">
+          <div class="col-12">
+            <div class="advanced-search-card mb-2rem">
+              <div class="results-header mb-1rem">
+                <h3>
+                  <i class="fas fa-file-alt"></i>
+                  Article Summaries
+                </h3>
+                <div class="summary-actions">
+                  <button class="btn-outline-sm js-view-btn active" data-view="tldr" type="button">TL;DR</button>
+                  <button class="btn-outline-sm js-view-btn" data-view="medium" type="button">Medium</button>
+                  <button class="btn-outline-sm js-view-btn" data-view="detailed" type="button">Detailed</button>
+                  <button class="btn-outline-sm js-toggle-full-text ml-05rem" type="button">
+                    <i class="fas fa-eye-slash"></i>
+                    Hide
+                  </button>
+                </div>
+              </div>
+              <div class="full-text-content js-full-text full-text-box">
+                <div class="full-text-views">
+                  <div class="js-full-text-view" data-view="tldr">
+                    <p class="fb-sm text-faint">
+                      TL;DR: Microgravity weakens bone by disrupting load-dependent signaling (e.g., p21,
+                      Wnt/sclerostin),
+                      leading to reduced cortical thickness and increased resorption. Countermeasures must restore
+                      mechanical cues.
+                    </p>
+                  </div>
+                  <div class="js-full-text-view is-hidden" data-view="medium">
+                    <p class="fb-sm text-faint">
+                      Medium: Spaceflight and analog unloading reduce gravity-driven strain, suppressing
+                      osteoblastogenic
+                      pathways and elevating osteoclast activity. Evidence across ISS missions and bed-rest trials shows
+                      downregulation of anabolic signaling (Wnt/β-catenin) via sclerostin and checkpoint control via
+                      p21.
+                      Outcomes include loss of cortical bone area, thinning, and compromised microarchitecture.
+                    </p>
+                  </div>
+                  <div class="js-full-text-view is-hidden" data-view="detailed">
+                    <p class="fb-sm text-faint">
+                      Detailed: Transcriptomic and histomorphometric analyses reveal microgravity-mediated alterations
+                      in
+                      osteocyte mechanotransduction, including elevated Sost (sclerostin), modulation of p21/CDKN1A, and
+                      shifts in RANKL/OPG balance favoring osteoclastogenesis. Imaging (μCT) demonstrates decreased
+                      cortical thickness and porosity changes; serum markers indicate heightened resorption. Exercise
+                      and
+                      mechanical loading countermeasures partially restore strain magnitude/frequency and normalize
+                      downstream pathways.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="advanced-search-card mb-2rem">
+              <div class="results-header mb-1rem">
+                <h3>
+                  <i class="fas fa-tags"></i>
+                  Keywords & Topics
+                </h3>
+              </div>
+              <div class="word-cloud js-word-cloud"></div>
+              <div class="keyword-tags-row">
+                <span class="keyword-tag">Microgravity</span>
+                <span class="keyword-tag">Cortical Bone</span>
+                <span class="keyword-tag">Osteocytic</span>
+                <span class="keyword-tag">Spaceflight</span>
+                <span class="keyword-tag">Regulation</span>
+                <span class="keyword-tag">p21</span>
+              </div>
+            </div>
+
+            <div class="advanced-search-card mb-2rem">
+              <div class="results-header mb-1-5rem">
+                <h3>
+                  <i class="fas fa-chart-bar"></i>
+                  Content Analysis
+                </h3>
+              </div>
+              <div class="content-analysis content-analysis-row">
+                <div class="analysis-badge">
+                  <span class="fb-regular"><i class="fas fa-font icon-blue mr-05rem"></i>Word Count: <b>2,950</b></span>
+                </div>
+                <div class="analysis-badge">
+                  <span class="fb-regular"><i class="fas fa-signal icon-green mr-05rem"></i>Complexity:
+                    <b>Low</b></span>
+                </div>
+                <div class="analysis-badge">
+                  <span class="fb-regular"><i class="fas fa-flask icon-orange mr-05rem"></i>Type: <b>Experimental
+                      Study</b></span>
+                </div>
+                <div class="analysis-badge">
+                  <span class="fb-regular"><i class="fas fa-clock icon-red mr-05rem"></i>Read Time: <b>14
+                      mins</b></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="advanced-search-card">
+              <div class="results-header mb-2rem">
+                <h3>
+                  <i class="fas fa-layer-group"></i>
+                  Similar Articles (Click to explore)
+                </h3>
+              </div>
+
+              <div class="similar-articles similar-articles-list">
+                <a href="#" class="result-item link-reset-block">
+                  <div class="result-title">Effects of spaceflight on cancellous and cortical bone in proximal femur in
+                    growing rats</div>
+                  <p class="fb-sm text-muted-soft">Mechanically unloading during spaceflight causes impaired
+                    loading-bearing capacity in cancellous bone...</p>
+                </a>
+                <a href="#" class="result-item link-reset-block">
+                  <div class="result-title">Ionizing Radiation Stimulates Expression of Pro-Osteoclastogenic Genes in
+                    Marrow</div>
+                  <p class="fb-sm text-muted-soft">Radiation exposure primes marrow microenvironments towards
+                    osteoclastic activity, which exacerbates bone loss...</p>
+                </a>
+                <a href="#" class="result-item link-reset-block">
+                  <div class="result-title">Spaceflight-induced vertebral bone loss in ovariectomized rats is associated
+                    with...</div>
+                  <p class="fb-sm text-muted-soft">Combined microgravity and estrogen deficiency accelerate trabecular
+                    rarefaction...</p>
+                </a>
+                <a href="#" class="result-item link-reset-block">
+                  <div class="result-title">17-day microgravity exposure in 16-Week female C57BL/6J mice is associated
+                    with...</div>
+                  <p class="fb-sm text-muted-soft">Transcriptomic profiling reveals suppression of osteoblastogenesis
+                    and enhancement of osteoclast function...</p>
+                </a>
+                <a href="#" class="result-item link-reset-block">
+                  <div class="result-title">Articular cartilage and meniscal fibrocartilage respond differently to
+                    extended unloading</div>
+                  <p class="fb-sm text-muted-soft">Tissue-specific remodeling responses highlight differential
+                    mechanobiology under unloading conditions...</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <script src="../assets/js/scripts.bundle.js"></script>
+      <script src="../assets/js/custom/sidebar.js"></script>
+      <script src="../assets/plugins/aos-master/src/aos.js"></script>
+      <script src="../assets/js/custom/navbar.js"></script>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+          });
+
+          const toggleCheckboxes = document.querySelectorAll('.toggle-checkbox');
+          toggleCheckboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function () {
+              const slider = this.nextElementSibling;
+              if (this.checked) {
+                slider.style.backgroundColor = '#11CABE';
+              } else {
+                slider.style.backgroundColor = '#6c757d';
+              }
+            });
+          });
+
+          const searchInput = document.querySelector('.search-input');
+          const searchBtn = document.querySelector('.search-btn');
+
+          if (searchBtn) {
+            searchBtn.addEventListener('click', function () {
+              const term = (searchInput && searchInput.value) ? searchInput.value.trim() : '';
+              if (term) {
+                performSearch(term);
+              } else {
+                alert('Searching...');
+              }
+            });
+          }
+
+          function performSearch(term) {
+            console.log('Searching for:', term);
+            alert(`Searching for: "${term}"`);
+          }
+
+          const fullText = document.querySelector('.js-full-text');
+          const toggleFullTextBtn = document.querySelector('.js-toggle-full-text');
+          if (toggleFullTextBtn && fullText) {
+            toggleFullTextBtn.addEventListener('click', function () {
+              const isHidden = fullText.style.display === 'none';
+              fullText.style.display = isHidden ? 'block' : 'none';
+              this.innerHTML = isHidden
+                ? '<i class="fas fa-eye-slash"></i> Hide'
+                : '<i class="fas fa-eye"></i> Show';
+            });
+          }
+
+          const viewButtons = document.querySelectorAll('.js-view-btn');
+          const views = document.querySelectorAll('.js-full-text-view');
+          if (viewButtons.length && views.length) {
+            viewButtons.forEach(btn => {
+              btn.addEventListener('click', () => {
+                const target = btn.getAttribute('data-view');
+                viewButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                views.forEach(v => {
+                  if (v.getAttribute('data-view') === target) {
+                    v.classList.remove('is-hidden');
+                    v.style.display = 'block';
+                  } else {
+                    v.classList.add('is-hidden');
+                    v.style.display = 'none';
+                  }
+                });
+              });
+            });
+          }
+
+          const wordCloudEl = document.querySelector('.js-word-cloud');
+          if (wordCloudEl) {
+            const words = [
+              { text: 'Cortical', weight: 8 },
+              { text: 'Bone', weight: 9 },
+              { text: 'Microgravity', weight: 10 },
+              { text: 'Osteocytic', weight: 8 },
+              { text: 'Spaceflight', weight: 9 },
+              { text: 'Regulation', weight: 7 },
+              { text: 'p21', weight: 6 },
+              { text: 'Thickness', weight: 7 },
+              { text: 'Pathway', weight: 6 },
+              { text: 'Tissue', weight: 6 }
+            ];
+
+            words.forEach(({ text, weight }) => {
+              const span = document.createElement('span');
+              span.textContent = text;
+              span.style.fontWeight = 600;
+              span.style.color = '#FFFFFF';
+              span.style.lineHeight = '1';
+              span.style.cursor = 'pointer';
+              span.style.userSelect = 'none';
+              const size = 0.85 + (weight / 10) * (2 - 0.85);
+              span.style.fontSize = size + 'rem';
+              span.addEventListener('click', () => alert(`Filter by: ${text}`));
+              wordCloudEl.appendChild(span);
+            });
+          }
+
+
+        });
+      </script>
+
+
+
+</body>
+
+</html>

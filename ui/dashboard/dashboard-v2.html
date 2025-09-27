@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NASA Space Biology | Dashboard</title>
+  <meta content="NASA Space Biology | Dashboard" property="og:title">
+  <meta content="NASA Space Biology | Dashboard" property="twitter:title">
+  <meta name="description" content="NASA Space Biology | Dashboard">
+
+  <link href="../assets/media/images/icons/logo.jpg" rel="shortcut icon" type="image/x-icon">
+
+  <link href="../assets/css/styles.bundle.css" rel="stylesheet" type="text/css">
+  <link href="../assets/plugins/aos-master/src/aos.css" rel="stylesheet" type="text/css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="../assets/css/pages/dashboard-v2.css" rel="stylesheet" type="text/css">
+</head>
+
+<body class="">
+
+
+  <nav class="sidebar js-sidebar" data-aos="fade-right">
+    <div class="container">
+      <div class="sidebar-logo js-sidebar-logo" data-aos="fade-down" data-aos-delay="100">
+        <img src="../assets/media/images/icons/logo.jpg" alt="" class="sidebar-logo__image">
+      </div>
+      <div class="sidebar-menu">
+        <img src="../assets/media/images/icons/menu.svg" alt=""
+          class="sidebar-menu__hamburger-menu js-sidebar-menu__hamburger-menu">
+        <a href="dashboard-v2.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="100">
+          <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Dashboard</p>
+        </a>
+        <a href="search-page.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="200">
+          <img src="../assets/media/images/icons/search.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Search</p>
+        </a>
+        <a href="knowledge-gaps.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="300">
+          <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+          <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+        </a>
+        <a href="consensus-analysis.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="400">
+          <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Consensus Analysis</p>
+        </a>
+        <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+          <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+          <p class="sidebar-menu__list-name">Settings</p>
+        </a>
+      </div>
+    </div>
+    <div class="sidebar-menu--mobile">
+      <a href="dashboard-v2.html" class="sidebar-menu__list active" data-aos="fade-right" data-aos-delay="100">
+        <img src="../assets/media/images/icons/dashboard-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Dashboard</p>
+      </a>
+      <a href="search-page.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="200">
+        <img src="../assets/media/images/icons/search.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+        <p class="sidebar-menu__list-name">Search</p>
+      </a>
+      <a href="knowledge-gaps.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="300">
+        <img src="../assets/media/images/icons/science-symbol.png" alt="" class="sidebar-menu__list-icon" style="width: 24px;height: 24px;">
+        <p class="sidebar-menu__list-name">Knowledge Gaps</p>
+      </a>
+      <a href="consensus-analysis.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="400">
+        <img src="../assets/media/images/icons/market-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Consensus Analysis</p>
+      </a>
+      <a href="profile-v2.html" class="sidebar-menu__list" data-aos="fade-right" data-aos-delay="500">
+        <img src="../assets/media/images/icons/settings-menu-icon.svg" alt="" class="sidebar-menu__list-icon">
+        <p class="sidebar-menu__list-name">Settings</p>
+      </a>
+    </div>
+  </nav>
+  <div class="container container--dashboard-v2">
+    <nav class="navbar navbar-expand-lg header-navbar header-navbar-dashboard--v2" data-aos="fade-down">
+      <div class="container container--dashboard-nav">
+        <div class="navbar-left">
+          <a class="navbar-brand" href="#">
+            <p class="navbar-brand__text">Dashboard</p>
+            <img src="../assets/media/images/icons/logo.jpg" alt="" class="navbar-brand__icon">
+          </a>
+        </div>
+        <div class="navbar-right">
+          <div class="navbar-notifications">
+            <img src="../assets/media/images/icons/notifications.svg" alt="notifications-icon"
+              class="navbar-notifications__image">
+            <div class="navbar-notifications__dropdown">
+              <p class="fb-regular fb-regular--bold notifications__title">Notifications</p>
+              <div class="notifications__box">
+                <div class="notifications__item">
+                  <div class="notifications__item-message">
+                    <p class="notifications__item-sender">Welcome!</p>
+                    <p class="notifications__item-text">Space Biology Research Article</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="navbar-profile-menu">
+            <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+            <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+              class="navbar-profile-menu__image">
+            <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+              class="navbar-profile-menu__arrow">
+            <div class="navbar-profile-menu__dropdown">
+              <div class="navbar-profile-menu__dropdown-item">
+                <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+              </div>
+              <div class="navbar-profile-menu__dropdown-item">
+                <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+              </div>
+            </div>
+          </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <img src="../assets/media/images/icons/menu.svg" alt="MENU">
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <div class="navbar-collapse__content">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="dashboard-v2.html">Dashboard</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="search-page.html">Search</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="knowledge-gaps.html">Knowledge Gaps</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="consensus-analysis.html">Consensus Analysis</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="profile-v2.html">Profile</a>
+              </li>
+            </ul>
+            <div class="navbar-profile-menu">
+              <p class="navbar-profile-menu__text">Artin Dorzadeh</p>
+              <img src="../assets/media/images/profile-photo.png" alt="profile-photo-icon"
+                class="navbar-profile-menu__image">
+              <img src="../assets/media/images/icons/arrow-down.svg" alt="arrow-down-icon"
+                class="navbar-profile-menu__arrow">
+              <div class="navbar-profile-menu__dropdown">
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="profile-v2.html">Account</a>
+                </div>
+                <div class="navbar-profile-menu__dropdown-item">
+                  <a class="fb-regular dropdown-item__link" href="sign-in-v2.html">Log Out</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="navbar-search-popup">
+          <input type="text" class="navbar-search-popup__input js-navbar-search-popup__input" placeholder="Search">
+          <img src="../assets/media/images/icons/search.svg" alt="search-icon" class="navbar-search-popup__image">
+        </div>
+      </div>
+    </nav>
+    <div class="container container--dashboard">
+
+      <div class="row mb-4" data-aos="fade-up">
+        <div class="col-12">
+          <h1 class="dashboard-main-title">
+            <i class="fas fa-dna"></i>
+             Biology Dashboard
+          </h1>
+          <p class="dashboard-subtitle">Discover & Explore Space Biology Research</p>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="100">
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-card__icon">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="stat-card__content">
+              <div class="stat-card__number">2,847</div>
+              <div class="stat-card__label">Research Papers</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-card__icon">
+              <i class="fas fa-microscope"></i>
+            </div>
+            <div class="stat-card__content">
+              <div class="stat-card__number">156</div>
+              <div class="stat-card__label">Research Domains</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-card__icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <div class="stat-card__content">
+              <div class="stat-card__number">4,892</div>
+              <div class="stat-card__label">Keywords Available</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-card__icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="stat-card__content">
+              <div class="stat-card__number">98.5%</div>
+              <div class="stat-card__label">Search Accuracy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="200">
+        <div class="col-lg-6 mb-4">
+          <div class="content-card">
+            <div class="content-card__header">
+              <h3>
+                <i class="fas fa-lightbulb"></i>
+                Latest Research Findings
+              </h3>
+            </div>
+            <div class="content-card__body">
+              <div class="finding-item">
+                <div class="finding-item__icon">
+                  <i class="fas fa-dna"></i>
+                </div>
+                <div class="finding-item__content">
+                  <h4>CRISPR Gene Editing in Microgravity</h4>
+                  <p>Revolutionary breakthrough in space-based genetic modification techniques</p>
+                  <div class="finding-item__meta">
+                    <span class="badge badge-primary">Breakthrough</span>
+                    <span class="finding-item__date">Dec 15, 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="finding-item">
+                <div class="finding-item__icon">
+                  <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="finding-item__content">
+                  <h4>Cardiovascular Adaptation in Space</h4>
+                  <p>New insights into heart function during extended space missions</p>
+                  <div class="finding-item__meta">
+                    <span class="badge badge-success">Published</span>
+                    <span class="finding-item__date">Dec 12, 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="finding-item">
+                <div class="finding-item__icon">
+                  <i class="fas fa-seedling"></i>
+                </div>
+                <div class="finding-item__content">
+                  <h4>Plant Growth Optimization</h4>
+                  <p>Advanced hydroponic systems for sustainable space agriculture</p>
+                  <div class="finding-item__meta">
+                    <span class="badge badge-warning">In Review</span>
+                    <span class="finding-item__date">Dec 10, 2024</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 mb-4">
+          <div class="content-card">
+            <div class="content-card__header">
+              <h3>
+                <i class="fas fa-chart-pie"></i>
+                Research Areas Distribution
+              </h3>
+            </div>
+            <div class="content-card__body">
+              <div class="chart-container">
+                <div class="pie-chart-wrapper">
+                  <div class="pie-chart">
+                    <div class="pie-segment segment-1"></div>
+                    <div class="pie-segment segment-2"></div>
+                    <div class="pie-segment segment-3"></div>
+                    <div class="pie-segment segment-4"></div>
+                    <div class="pie-segment segment-5"></div>
+                  </div>
+                  <div class="pie-center">
+                    <span class="pie-center__number">156</span>
+                    <span class="pie-center__label">Areas</span>
+                  </div>
+                </div>
+                <div class="pie-legend">
+                  <div class="legend-item">
+                    <div class="legend-color color-1"></div>
+                    <span class="legend-label">Space Medicine</span>
+                    <span class="legend-percentage">28%</span>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-color color-2"></div>
+                    <span class="legend-label">Plant Biology</span>
+                    <span class="legend-percentage">24%</span>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-color color-3"></div>
+                    <span class="legend-label">Microgravity Effects</span>
+                    <span class="legend-percentage">22%</span>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-color color-4"></div>
+                    <span class="legend-label">Radiation Biology</span>
+                    <span class="legend-percentage">16%</span>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-color color-5"></div>
+                    <span class="legend-label">Other</span>
+                    <span class="legend-percentage">10%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="400">
+        <div class="col-12">
+          <div class="content-card">
+            <div class="content-card__header">
+              <h3>
+                <i class="fas fa-project-diagram"></i>
+                Research Knowledge Graph
+              </h3>
+              <div class="graph-controls">
+                <button class="btn-control active" data-filter="all">All Connections</button>
+                <button class="btn-control" data-filter="authors">Authors</button>
+                <button class="btn-control" data-filter="concepts">Concepts</button>
+                <button class="btn-control" data-filter="institutions">Institutions</button>
+              </div>
+            </div>
+            <div class="content-card__body">
+              <div class="knowledge-graph-container">
+                <div class="graph-legend">
+                  <div class="legend-item">
+                    <div class="legend-node node-paper"></div>
+                    <span>Research Papers</span>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-node node-author"></div>
+                    <span>Authors</span>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-node node-concept"></div>
+                    <span>Concepts</span>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-node node-institution"></div>
+                    <span>Institutions</span>
+                  </div>
+                </div>
+                <div class="graph-visualization">
+                  <div class="network-container">
+                    <svg id="networkGraph" width="100%" height="500px"></svg>
+                  </div>
+                </div>
+                <div class="graph-details" id="graphDetails" style="display: none;">
+                  <h5>Selected Node Details</h5>
+                  <div class="node-info">
+                    <div class="node-title" id="nodeTitle"></div>
+                    <div class="node-type" id="nodeType"></div>
+                    <div class="node-connections" id="nodeConnections"></div>
+                    <div class="node-actions">
+                      <button class="btn-sm btn-primary">View Details</button>
+                      <button class="btn-sm btn-outline">Explore Related</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="500">
+        <div class="col-lg-6 mb-4">
+          <div class="content-card">
+            <div class="content-card__header">
+              <h3>
+                <i class="fas fa-users"></i>
+                Author Collaboration Network
+              </h3>
+            </div>
+            <div class="content-card__body">
+              <div class="collaboration-network">
+                <div class="network-stats">
+                  <div class="network-stat">
+                    <span class="stat-value">89</span>
+                    <span class="stat-label">Collaboration Clusters</span>
+                  </div>
+                  <div class="network-stat">
+                    <span class="stat-value">2.3</span>
+                    <span class="stat-label">Avg. Co-authors per Paper</span>
+                  </div>
+                  <div class="network-stat">
+                    <span class="stat-value">156</span>
+                    <span class="stat-label">International Collaborations</span>
+                  </div>
+                </div>
+                <div class="top-collaborators">
+                  <h5>Top Collaborating Authors</h5>
+                  <div class="collaborator-list">
+                    <div class="collaborator-item">
+                      <div class="collaborator-info">
+                        <h6>Dr. Sarah Johnson</h6>
+                        <p>NASA Ames Research Center</p>
+                      </div>
+                      <div class="collaboration-count">
+                        <span class="count">47</span>
+                        <span class="label">Papers</span>
+                      </div>
+                    </div>
+                    <div class="collaborator-item">
+                      <div class="collaborator-info">
+                        <h6>Dr. Michael Chen</h6>
+                        <p>MIT Space Biology Lab</p>
+                      </div>
+                      <div class="collaboration-count">
+                        <span class="count">42</span>
+                        <span class="label">Papers</span>
+                      </div>
+                    </div>
+                    <div class="collaborator-item">
+                      <div class="collaborator-info">
+                        <h6>Dr. Elena Rodriguez</h6>
+                        <p>European Space Agency</p>
+                      </div>
+                      <div class="collaboration-count">
+                        <span class="count">38</span>
+                        <span class="label">Papers</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="content-card">
+            <div class="content-card__header">
+              <h3>
+                <i class="fas fa-lightbulb"></i>
+                Concept Evolution Network
+              </h3>
+            </div>
+            <div class="content-card__body">
+              <div class="concept-evolution">
+                <div class="concept-timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-concepts">
+                      <span class="concept-tag">Microgravity Effects</span>
+                      <span class="concept-tag">Cardiovascular Health</span>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-year">2021</div>
+                    <div class="timeline-concepts">
+                      <span class="concept-tag">Plant Growth</span>
+                      <span class="concept-tag">Radiation Protection</span>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-concepts">
+                      <span class="concept-tag">CRISPR Technology</span>
+                      <span class="concept-tag">Space Agriculture</span>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-concepts">
+                      <span class="concept-tag">Mars Mission Prep</span>
+                      <span class="concept-tag">Long-term Health</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="concept-connections">
+                  <h5>Emerging Research Areas</h5>
+                  <div class="connection-item">
+                    <span class="connection-strength strong">Strong</span>
+                    <span class="connection-text">Microgravity ↔ Cardiovascular Health</span>
+                  </div>
+                  <div class="connection-item">
+                    <span class="connection-strength medium">Medium</span>
+                    <span class="connection-text">Plant Growth ↔ Space Agriculture</span>
+                  </div>
+                  <div class="connection-item">
+                    <span class="connection-strength weak">Weak</span>
+                    <span class="connection-text">CRISPR ↔ Radiation Protection</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <script src="../assets/js/scripts.bundle.js"></script>
+    <script src="../assets/js/custom/sidebar.js"></script>
+    <script src="../assets/plugins/aos-master/src/aos.js"></script>
+    <script src="../assets/js/custom/navbar.js"></script>
+    
+
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script>
+      function initializeNetworkGraph() {
+        const nodes = [
+          { id: "center", name: "Space Biology", type: "center", group: 0, size: 50 },
+
+          { id: "microgravity", name: "Microgravity", type: "paper", group: 1, size: 30 },
+          { id: "plant-growth", name: "Plant Growth", type: "paper", group: 1, size: 30 },
+          { id: "radiation", name: "Radiation", type: "paper", group: 1, size: 30 },
+          { id: "gene-therapy", name: "Gene Therapy", type: "paper", group: 1, size: 30 },
+          { id: "cardio", name: "Cardio", type: "paper", group: 1, size: 30 },
+          { id: "neuroscience", name: "Neuroscience", type: "paper", group: 1, size: 30 },
+          { id: "immunology", name: "Immunology", type: "paper", group: 1, size: 30 },
+          { id: "metabolism", name: "Metabolism", type: "paper", group: 1, size: 30 },
+
+          { id: "dr-johnson", name: "Dr. Johnson", type: "author", group: 2, size: 30 },
+          { id: "dr-chen", name: "Dr. Chen", type: "author", group: 2, size: 30 },
+          { id: "dr-rodriguez", name: "Dr. Rodriguez", type: "author", group: 2, size: 30 },
+          { id: "dr-wilson", name: "Dr. Wilson", type: "author", group: 2, size: 30 },
+          { id: "dr-smith", name: "Dr. Smith", type: "author", group: 2, size: 30 },
+          { id: "dr-brown", name: "Dr. Brown", type: "author", group: 2, size: 30 },
+          { id: "dr-davis", name: "Dr. Davis", type: "author", group: 2, size: 30 },
+          { id: "dr-miller", name: "Dr. Miller", type: "author", group: 2, size: 30 },
+
+          { id: "research-concept", name: "Research", type: "concept", group: 3, size: 25 },
+          { id: "innovation-concept", name: "Innovation", type: "concept", group: 3, size: 25 },
+          { id: "discovery-concept", name: "Discovery", type: "concept", group: 3, size: 25 },
+          { id: "development-concept", name: "Development", type: "concept", group: 3, size: 25 },
+          { id: "science-concept", name: "Science", type: "concept", group: 3, size: 25 },
+          { id: "technology-concept", name: "Technology", type: "concept", group: 3, size: 25 },
+          { id: "exploration-concept", name: "Exploration", type: "concept", group: 3, size: 25 },
+          { id: "future-concept", name: "Future", type: "concept", group: 3, size: 25 },
+
+          { id: "nasa", name: "NASA", type: "institution", group: 4, size: 28 },
+          { id: "mit", name: "MIT", type: "institution", group: 4, size: 28 },
+          { id: "harvard", name: "Harvard", type: "institution", group: 4, size: 28 },
+          { id: "stanford", name: "Stanford", type: "institution", group: 4, size: 28 },
+          { id: "esa", name: "ESA", type: "institution", group: 4, size: 28 },
+          { id: "jaxa", name: "JAXA", type: "institution", group: 4, size: 28 }
+        ];
+
+        const links = [
+          { source: "center", target: "microgravity", strength: 0.8, type: "strong" },
+          { source: "center", target: "plant-growth", strength: 0.8, type: "strong" },
+          { source: "center", target: "radiation", strength: 0.8, type: "strong" },
+          { source: "center", target: "gene-therapy", strength: 0.8, type: "strong" },
+          { source: "center", target: "cardio", strength: 0.8, type: "strong" },
+          { source: "center", target: "neuroscience", strength: 0.8, type: "strong" },
+          { source: "center", target: "immunology", strength: 0.8, type: "strong" },
+          { source: "center", target: "metabolism", strength: 0.8, type: "strong" },
+
+          { source: "microgravity", target: "plant-growth", strength: 0.6, type: "medium" },
+          { source: "radiation", target: "gene-therapy", strength: 0.6, type: "medium" },
+          { source: "cardio", target: "microgravity", strength: 0.6, type: "medium" },
+          { source: "neuroscience", target: "immunology", strength: 0.6, type: "medium" },
+          { source: "metabolism", target: "cardio", strength: 0.6, type: "medium" },
+
+          { source: "dr-johnson", target: "cardio", strength: 0.4, type: "medium" },
+          { source: "dr-chen", target: "plant-growth", strength: 0.4, type: "medium" },
+          { source: "dr-rodriguez", target: "radiation", strength: 0.4, type: "medium" },
+          { source: "dr-wilson", target: "gene-therapy", strength: 0.4, type: "medium" },
+          { source: "dr-smith", target: "microgravity", strength: 0.4, type: "medium" },
+          { source: "dr-brown", target: "neuroscience", strength: 0.4, type: "medium" },
+          { source: "dr-davis", target: "immunology", strength: 0.4, type: "medium" },
+          { source: "dr-miller", target: "metabolism", strength: 0.4, type: "medium" },
+
+          { source: "research-concept", target: "dr-johnson", strength: 0.3, type: "weak" },
+          { source: "innovation-concept", target: "dr-chen", strength: 0.3, type: "weak" },
+          { source: "discovery-concept", target: "dr-rodriguez", strength: 0.3, type: "weak" },
+          { source: "development-concept", target: "dr-wilson", strength: 0.3, type: "weak" },
+          { source: "science-concept", target: "dr-smith", strength: 0.3, type: "weak" },
+          { source: "technology-concept", target: "dr-brown", strength: 0.3, type: "weak" },
+          { source: "exploration-concept", target: "dr-davis", strength: 0.3, type: "weak" },
+          { source: "future-concept", target: "dr-miller", strength: 0.3, type: "weak" },
+
+          { source: "nasa", target: "microgravity", strength: 0.4, type: "medium" },
+          { source: "mit", target: "plant-growth", strength: 0.4, type: "medium" },
+          { source: "harvard", target: "cardio", strength: 0.4, type: "medium" },
+          { source: "stanford", target: "gene-therapy", strength: 0.4, type: "medium" },
+          { source: "esa", target: "radiation", strength: 0.4, type: "medium" },
+          { source: "jaxa", target: "neuroscience", strength: 0.4, type: "medium" },
+
+          { source: "nasa", target: "mit", strength: 0.3, type: "weak" },
+          { source: "harvard", target: "stanford", strength: 0.3, type: "weak" },
+          { source: "esa", target: "jaxa", strength: 0.3, type: "weak" }
+        ];
+
+        const colors = {
+          center: "#246CF9",
+          paper: "#246CF9",
+          author: "#11CABE",
+          concept: "#F27F16",
+          institution: "#BD47FB",
+          small: "#A5ADCF"
+        };
+
+        // Create SVG with proper centering
+        const svg = d3.select("#networkGraph");
+        const width = 1800;
+        const height = 650;
+        const margin = 60;
+
+        svg.attr("width", width)
+          .attr("height", height)
+          .style("display", "block")
+          .style("margin", "0 auto")
+          .style("position", "relative")
+          .style("left", "0")
+          .style("width", "100%")
+          .style("max-width", "100%");
+
+        // Create container with proper margins
+        const container = svg.append("g")
+          .attr("transform", `translate(${margin}, ${margin})`);
+
+        // Create force simulation with proper centering
+        const simulation = d3.forceSimulation(nodes)
+          .force("link", d3.forceLink(links).id(d => d.id).distance(d => 180 / d.strength))
+          .force("charge", d3.forceManyBody().strength(d => -1000 * d.size / 50))
+          .force("center", d3.forceCenter((width - 2 * margin) * 0.32, (height - 2 * margin) / 2))
+          .force("collision", d3.forceCollide().radius(d => d.size + 25))
+          .force("x", d3.forceX((width - 2 * margin) * 0.32).strength(0.05))
+          .force("y", d3.forceY(((height - 2 * margin) / 2) + 50).strength(0.3))
+          .force("radial", d3.forceRadial(d => {
+            if (d.type === "center") return 0;
+            if (d.type === "paper") return 250;
+            if (d.type === "author") return 220;
+            if (d.type === "concept") return 200;
+            if (d.type === "institution") return 280;
+            return 180;
+          }, (width - 2 * margin) * 0.32, ((height - 2 * margin) / 2) + 50).strength(0.4));
+
+        const link = container.append("g")
+          .attr("class", "links")
+          .selectAll("line")
+          .data(links)
+          .enter().append("line")
+          .attr("class", "link")
+          .attr("stroke", "#A5ADCF")
+          .attr("stroke-width", 1.5)
+          .attr("stroke-opacity", 0.6)
+          .attr("stroke-dasharray", "none");
+
+        const node = container.append("g")
+          .selectAll("g")
+          .data(nodes)
+          .enter()
+          .append("g")
+          .attr("class", "node")
+          .style("cursor", "pointer");
+
+        node.append("circle")
+          .attr("r", d => d.size)
+          .style("fill", d => colors[d.type])
+          .style("stroke", "rgba(255, 255, 255, 0.2)")
+          .style("stroke-width", 2)
+          .style("filter", d => d.type === "center" ? "url(#glow)" : "none");
+
+        node.append("text")
+          .attr("text-anchor", "middle")
+          .attr("dy", d => d.type === "center" ? -5 : 5)
+          .style("fill", "#ffffff")
+          .style("font-size", d => {
+            if (d.type === "center") return "14px";
+            if (d.type === "small") return "8px";
+            return "10px";
+          })
+          .style("font-weight", d => d.type === "center" ? "700" : "600")
+          .text(d => d.name);
+
+        node.filter(d => d.type === "center")
+          .append("text")
+          .attr("text-anchor", "middle")
+          .attr("dy", 10)
+          .style("fill", "#A5ADCF")
+          .style("font-size", "10px")
+          .style("font-weight", "500")
+          .text("Research Hub");
+
+        const defs = svg.append("defs");
+        const glowFilter = defs.append("filter")
+          .attr("id", "glow")
+          .append("feGaussianBlur")
+          .attr("stdDeviation", 4)
+          .attr("result", "coloredBlur");
+
+        defs.select("filter")
+          .append("feMerge")
+          .append("feMergeNode")
+          .attr("in", "coloredBlur");
+
+        defs.select("filter")
+          .append("feMerge")
+          .append("feMergeNode")
+          .attr("in", "SourceGraphic");
+
+        const gradient = defs.append("radialGradient")
+          .attr("id", "centerGradient")
+          .attr("cx", "50%")
+          .attr("cy", "50%")
+          .attr("r", "50%");
+
+        gradient.append("stop")
+          .attr("offset", "0%")
+          .attr("stop-color", "#4A90E2")
+          .attr("stop-opacity", 1);
+
+        gradient.append("stop")
+          .attr("offset", "100%")
+          .attr("stop-color", "#246CF9")
+          .attr("stop-opacity", 1);
+
+        node.filter(d => d.type === "center")
+          .select("circle")
+          .style("fill", "url(#centerGradient)");
+
+        simulation.on("tick", () => {
+          link
+            .attr("x1", d => d.source.x)
+            .attr("y1", d => d.source.y)
+            .attr("x2", d => d.target.x)
+            .attr("y2", d => d.target.y);
+
+          node
+            .attr("transform", d => `translate(${d.x}, ${d.y})`);
+        });
+
+        node
+          .on("mouseover", function (event, d) {
+            link
+              .attr("stroke", l => {
+                if (l.source.id === d.id || l.target.id === d.id) {
+                  return colors[d.type];
+                }
+                return "#A5ADCF";
+              })
+              .attr("stroke-width", l => {
+                if (l.source.id === d.id || l.target.id === d.id) {
+                  return 3;
+                }
+                return 1.5;
+              })
+              .attr("stroke-opacity", l => {
+                if (l.source.id === d.id || l.target.id === d.id) {
+                  return 0.9;
+                }
+                return 0.3;
+              });
+
+            d3.select(this)
+              .select("circle")
+              .style("stroke", "#ffffff")
+              .style("stroke-width", 3);
+
+            showNodeDetails(d);
+          })
+          .on("mouseout", function (event, d) {
+            link
+              .attr("stroke", "#A5ADCF")
+              .attr("stroke-width", 1.5)
+              .attr("stroke-opacity", 0.6);
+
+            d3.select(this)
+              .select("circle")
+              .style("stroke", "rgba(255, 255, 255, 0.2)")
+              .style("stroke-width", 2);
+
+            hideNodeDetails();
+          })
+          .on("click", function (event, d) {
+            const isHighlighted = d3.select(this).classed("highlighted");
+
+            if (isHighlighted) {
+              d3.select(this).classed("highlighted", false);
+              link
+                .attr("stroke", "#A5ADCF")
+                .attr("stroke-width", 1.5)
+                .attr("stroke-opacity", 0.6);
+            } else {
+              d3.selectAll(".node").classed("highlighted", false);
+              d3.select(this).classed("highlighted", true);
+              link
+                .attr("stroke", l => {
+                  if (l.source.id === d.id || l.target.id === d.id) {
+                    return colors[d.type];
+                  }
+                  return "#A5ADCF";
+                })
+                .attr("stroke-width", l => {
+                  if (l.source.id === d.id || l.target.id === d.id) {
+                    return 3;
+                  }
+                  return 1.5;
+                })
+                .attr("stroke-opacity", l => {
+                  if (l.source.id === d.id || l.target.id === d.id) {
+                    return 0.9;
+                  }
+                  return 0.3;
+                });
+            }
+          });
+
+        node.call(d3.drag()
+          .on("start", dragstarted)
+          .on("drag", dragged)
+          .on("end", dragended));
+
+        function dragstarted(event, d) {
+          if (!event.active) simulation.alphaTarget(0.3).restart();
+          d.fx = d.x;
+          d.fy = d.y;
+        }
+
+        function dragged(event, d) {
+          d.fx = event.x;
+          d.fy = event.y;
+        }
+
+        function dragended(event, d) {
+          if (!event.active) simulation.alphaTarget(0);
+          d.fx = null;
+          d.fy = null;
+        }
+      }
+
+      function showNodeDetails(node) {
+        const detailsDiv = document.getElementById('graphDetails');
+        const titleDiv = document.getElementById('nodeTitle');
+        const typeDiv = document.getElementById('nodeType');
+        const connectionsDiv = document.getElementById('nodeConnections');
+
+        titleDiv.textContent = node.name;
+        typeDiv.textContent = `Type: ${node.type.charAt(0).toUpperCase() + node.type.slice(1)}`;
+        connectionsDiv.textContent = `Connections: ${node.group}`;
+
+        detailsDiv.style.display = 'block';
+      }
+
+      function hideNodeDetails() {
+        const detailsDiv = document.getElementById('graphDetails');
+        detailsDiv.style.display = 'none';
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        initializeNetworkGraph();
+
+        const filterButtons = document.querySelectorAll('.btn-control');
+        filterButtons.forEach(button => {
+          button.addEventListener('click', function () {
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            this.classList.add('active');
+
+            const filterType = this.getAttribute('data-filter');
+
+            applyGraphFilter(filterType);
+          });
+        });
+      });
+
+      function applyGraphFilter(filterType) {
+        const allNodes = d3.selectAll('.node');
+        const allLinks = d3.selectAll('.link');
+
+        if (filterType === 'all') {
+          allNodes.style('opacity', 1);
+          allLinks.style('opacity', 0.6);
+        } else {
+          allNodes.style('opacity', 0.3);
+          allLinks.style('opacity', 0.1);
+
+          allNodes.filter(d => {
+            if (filterType === 'authors') return d.type === 'author';
+            if (filterType === 'concepts') return d.type === 'concept';
+            if (filterType === 'institutions') return d.type === 'institution';
+            return false;
+          }).style('opacity', 1);
+
+          allNodes.filter(d => d.type === 'center').style('opacity', 1);
+
+          allLinks.filter(d => {
+            const sourceType = d.source.type;
+            const targetType = d.target.type;
+
+            if (filterType === 'authors') {
+              return sourceType === 'author' || targetType === 'author' ||
+                sourceType === 'center' || targetType === 'center';
+            }
+            if (filterType === 'concepts') {
+              return sourceType === 'concept' || targetType === 'concept' ||
+                sourceType === 'center' || targetType === 'center';
+            }
+            if (filterType === 'institutions') {
+              return sourceType === 'institution' || targetType === 'institution' ||
+                sourceType === 'center' || targetType === 'center';
+            }
+            return false;
+          }).style('opacity', 0.6);
+        }
+      }
+    </script>
+
+</body>
+
+</html>
